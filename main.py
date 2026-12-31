@@ -44,4 +44,5 @@ ax2.set_ylabel("Déflexion normalisée [mm]")
 ax2.set_title("Déflexions")
 
 plt.tight_layout()
+plt.savefig("Résultats.png")
 plt.show()
