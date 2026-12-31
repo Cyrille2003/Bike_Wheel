@@ -18,3 +18,8 @@ Then, run the FFT on the data to find the main harmonics. Results here:
 Therefore, my bike wheel is deformed in a kind of horse saddle way : 
 
 <img src="Horse_Saddle.jpg" alt="drawing" width="600"/>
+
+## Dependencies
+```txt
+python -m pip install pandas numpy matplotlib scipy
+```
